@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070b12"><title>ZX OM FF • GLORY CONTROL</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<div class="ambient"></div><main class="shell">
+<header class="top"><div class="brand"><div class="logo">ZX</div><div><b>ZX OM FF</b><small>GLORY CONTROL SYSTEM</small></div></div><div class="status"><i id="led"></i><span id="state">STOPPED</span></div></header>
+<section class="hero"><div class="eyebrow">LOCAL COMMAND INTERFACE <span>• ANDROID / TERMUX</span></div><h1>CONTROL <em>YOUR</em><br>GLORY SESSION</h1><p>Launch and monitor the existing application from one secure local dashboard.</p></section>
+<section class="grid">
+<article class="panel setup"><div class="panel-head"><div><small class="tag">01 / CONFIGURATION</small><h2>Session setup</h2></div><span class="chip">READY</span></div>
+<label>Squad mode</label><div class="choices"><button class="choice selected" data-squad="4 SQUAD">4 SQUAD</button><button class="choice" data-squad="8 SQUAD">8 SQUAD</button></div>
+<label for="guild">Guild ID</label><input id="guild" maxlength="32" autocomplete="off" placeholder="Enter Guild ID" spellcheck="false">
+<div class="note">RUN automatically stages the project in Termux private storage when needed, then launches app.py. Squad and Guild ID are exported as environment values; the original app must read them to use them automatically.</div>
+<div class="actions"><button id="run" class="primary">▶ RUN APP</button><button id="stop" class="danger" disabled>■ STOP</button></div><div id="notice" class="notice" aria-live="polite">Waiting for command.</div>
+</article>
+<article class="panel terminal"><div class="panel-head"><div><small class="tag">02 / LIVE OUTPUT</small><h2>Terminal stream</h2></div><span class="live"><i></i> LIVE</span></div>
+<div class="terminal-bar"><span>app.py — stdout / stderr</span><button id="clear">CLEAR VIEW</button></div><div id="output" class="output"><div class="welcome">ZX OM FF terminal initialized.<br>Output from app.py will appear here.</div></div>
+<form id="input-form" class="terminal-input"><span>›</span><input id="response" maxlength="2000" placeholder="Respond to the current app.py prompt…" autocomplete="off"><button type="submit">SEND</button></form>
+<div class="note">Prompt responses are sent exactly as typed. No unknown prompts are guessed or auto-filled.</div>
+</article>
+</section>
+<footer>CREATED BY <b>ZX OM FF</b><span>LOCALHOST ONLY • PROCESS GUARD ENABLED</span></footer>
+</main><script src="/script.js"></script>
+</body></html>
