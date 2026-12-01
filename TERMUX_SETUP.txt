@@ -1,0 +1,27 @@
+ZX OM FF GLORY WEB CONTROL — AUTO-STAGING EDITION
+
+Start the dashboard from the extracted project folder:
+   python web.py
+
+Open:
+   http://127.0.0.1:5000
+
+When RUN APP is pressed, web.py automatically copies the project from
+Android shared storage into ~/ZX_OM_FF_GLORY_WEB and launches app.py there.
+This avoids loading native .so modules directly from /storage/emulated/0.
+
+REQUIREMENTS:
+- The supplied native extension modules are built for CPython 3.13,
+  Android aarch64. The Python interpreter running web.py must be CPython 3.13.
+- Install the dashboard dependencies once in Termux:
+    pip install -r requirements.txt
+- The RUN button does not silently install packages or download code.
+
+SEND:
+- SEND passes a typed line to the running app.py stdin only.
+- It is disabled while the process is stopped.
+- It cannot execute Termux shell commands.
+- The app's interactive prompt definitions are hidden in compiled modules,
+  so prompt responses must be entered manually.
+
+Server default bind: 127.0.0.1. Stop server with CTRL+C in Termux.
